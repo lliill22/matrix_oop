@@ -9,6 +9,7 @@ S21Matrix::S21Matrix(int rows, int cols) {
   rows_ = rows;
   cols_ = cols;
   Allocate(*this);
+  hui();
 }
 
 S21Matrix::S21Matrix(const S21Matrix& other)
